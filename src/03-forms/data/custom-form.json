@@ -1,0 +1,72 @@
+[
+  {
+    "type": "input",
+    "name": "firstName",
+    "placeholder": "Leonardo",
+    "label": "First Name",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      },
+      { "type": "minLength", "value": 5 }
+    ]
+  },
+  {
+    "type": "input",
+    "name": "lasttName",
+    "placeholder": "Herrera",
+    "label": "Last Name",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      },
+      { "type": "minLength", "value": 5 }
+    ]
+  },
+  {
+    "type": "email",
+    "name": "email",
+    "placeholder": "example@gmail.com",
+    "label": "Email",
+    "value": "",
+    "validations": [
+      {
+        "type": "required"
+      },
+      {
+        "type": "email"
+      }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "favoriteGame",
+    "label": "Favorite Game",
+    "value": "",
+    "options": [
+      {
+        "id": 1,
+        "description": "Halo"
+      },
+      {
+        "id": 2,
+        "description": "Battlefield"
+      },
+      {
+        "id": 3,
+        "description": "Mario"
+      },
+      {
+        "id": 4,
+        "description": "MK"
+      }
+    ],
+    "validations": [
+      {
+        "type": "required"
+      }
+    ]
+  }
+]

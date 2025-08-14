@@ -1,9 +1,11 @@
 import { BrowserRouter, Navigate, Route, Routes, NavLink } from "react-router";
 import {
+  DynamicForm,
   FormikAbstract,
   FormikComponents,
   FormikPage,
   FormikYupPage,
+  RegisterFormikPage,
   RegisterPage,
 } from "../03-forms/pages";
 import react from "../assets/react.svg";
@@ -57,10 +59,18 @@ export const Navigation = () => {
             </li>
             <li>
               <NavLink
-                to="/users"
+                to="/formik-page"
                 className={({ isActive }) => (isActive ? "nav-active" : "")}
               >
-                Users
+                Register Formik Page
+              </NavLink>
+            </li>
+            <li>
+              <NavLink
+                to="/dynamic-form"
+                className={({ isActive }) => (isActive ? "nav-active" : "")}
+              >
+                Dynamic Form
               </NavLink>
             </li>
           </ul>
@@ -70,7 +80,8 @@ export const Navigation = () => {
           <Route path="formik-yup" element={<FormikYupPage />} />
           <Route path="formik-comp" element={<FormikComponents />} />
           <Route path="formik-abstract" element={<FormikAbstract />} />
-          <Route path="users" element={<h1>Users Page</h1>} />
+          <Route path="formik-page" element={<RegisterFormikPage />} />
+          <Route path="dynamic-form" element={<DynamicForm />} />
           <Route path="register" element={<RegisterPage />} />
 
           <Route path="/*" element={<Navigate to="/register" replace />} />
